@@ -1,6 +1,5 @@
-# vscode의 ask 모드로 ai 사용 및 문법적인 부분 (이 부분 이런 의도로 만들려고 하는데 이렇게 해도 되나? or 이 부분 이런 의도로 만들건데 문법 알려줘.)
-# ex) argparse 개념과 문법 알려줘
-# 위에서 언급한 정도로 ai 사용했습니다. 다만 "만들어줘" 라고는 쓰지는 않았습니다.
+# vscode의 ask 모드로 ai 사용 및 문법적인 부분 질문에 ai 활용함.
+
 import argparse
 import time
 
